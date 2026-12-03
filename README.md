@@ -1,4 +1,5 @@
 # Marketing Campaign Analysis
+![Marketing Campaign Dashboard](graphs/Campaign_Dashboard.png)
 
 ## Project Overview
 This project analyzes marketing campaign performance using Python and data analytics. It evaluates different marketing channels based on revenue, advertising spend, conversions, and return on investment (ROI).
