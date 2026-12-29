@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conversions,Revenue
 101,25,Male,35000,Email,500,10000,800,80,4000
@@ -15,3 +16,22 @@ Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conve
 113,31,Male,48000,Email,550,11000,900,100,5200
 114,26,Female,36000,Google Ads,1300,17000,1350,115,6200
 115,42,Male,68000,Social Media,1150,23000,1800,160,9800
+=======
+
+Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conversions,Revenue
+101,25,Male,35000,Email,500,10000,800,80,4000
+102,30,Female,45000,Google Ads,1200,15000,1200,100,6000
+103,28,Male,40000,Social Media,1000,20000,1500,120,7500
+104,35,Female,55000,Email,600,12000,1000,110,5500
+105,22,Male,30000,Google Ads,1500,18000,1400,90,5000
+106,40,Female,65000,Social Media,1300,25000,2000,180,11000
+107,27,Male,38000,Email,450,9000,750,90,4800
+108,32,Female,50000,Google Ads,1100,16000,1300,130,7000
+109,29,Male,42000,Social Media,900,22000,1700,150,9000
+110,45,Female,70000,Email,700,14000,1100,140,8000
+111,24,Male,32000,Google Ads,1400,19000,1500,100,5500
+112,38,Female,60000,Social Media,1250,24000,1900,170,10500
+113,31,Male,48000,Email,550,11000,900,100,5200
+114,26,Female,36000,Google Ads,1300,17000,1350,115,6200
+115,42,Male,68000,Social Media,1150,23000,1800,160,9800
+>>>>>>> a58e8798adf2427b74d3460d4fdee14d78566648
