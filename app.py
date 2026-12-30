@@ -22,13 +22,42 @@ st.write("Analyze marketing performance across different campaign channels.")
 try:
     # Load dataset
     data = pd.read_csv(DATA_PATH)
+
+    # Convert dataset columns into numeric values
+    numeric_columns = [
+    "Age",
+    "Income",
+    "Ad_Spend",
+    "Impressions",
+    "Clicks",
+    "Conversions",
+    "Revenue"
+]        
+
+    for col in numeric_columns:
+        if col in data.columns:
+            data[col] = pd.to_numeric(data[col], errors="coerce")
+
+    data = data.fillna(0)
+
     data.columns = data.columns.str.strip()
+    data.columns = data.columns.str.replace(" ", "_")
+
+    st.write("Dataset Columns:", data.columns.tolist())
 
     # Sidebar filter
     st.sidebar.header("Dashboard Filters")
 
+
     if "Campaign_Channel" in data.columns:
-        channels = sorted(data["Campaign_Channel"].dropna().unique())
+        channels = sorted(
+    data["Campaign_Channel"]
+    .dropna()
+    .astype(str)
+    .str.strip()
+    .loc[lambda x: ~x.isin(["0", "Campaign_Channel", ""])]
+    .unique()
+)
 
         selected_channels = st.sidebar.multiselect(
             "Select Campaign Channel",
@@ -71,7 +100,7 @@ try:
     st.success("Marketing Campaign Analysis loaded successfully!")
 
 except FileNotFoundError:
-    st.error("Dataset or graph file not found. Check your project folders.")
+  st.error("Dataset or graph file not found. Check your project folders.")
 
 except Exception as e:
     st.error(f"Error: {e}")

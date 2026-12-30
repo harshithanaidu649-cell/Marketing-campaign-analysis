@@ -1,7 +1,8 @@
-<<<<<<< HEAD
+
 
 Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conversions,Revenue
 101,25,Male,35000,Email,500,10000,800,80,4000
+
 102,30,Female,45000,Google Ads,1200,15000,1200,100,6000
 103,28,Male,40000,Social Media,1000,20000,1500,120,7500
 104,35,Female,55000,Email,600,12000,1000,110,5500
@@ -16,7 +17,6 @@ Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conve
 113,31,Male,48000,Email,550,11000,900,100,5200
 114,26,Female,36000,Google Ads,1300,17000,1350,115,6200
 115,42,Male,68000,Social Media,1150,23000,1800,160,9800
-=======
 
 Customer_ID,Age,Gender,Income,Campaign_Channel,Ad_Spend,Impressions,Clicks,Conversions,Revenue
 101,25,Male,35000,Email,500,10000,800,80,4000
